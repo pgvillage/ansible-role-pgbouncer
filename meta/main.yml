@@ -5,8 +5,8 @@ galaxy_info:
   author: S. Mannem
   description: |
     This role installs, configures and starts pgbouncer as a systemd service
-    to pool the normal PostgreSQL port, or the solon-proxy port.
-    This role is part of PgVillage, which is an opinated PostgreSQL deployment for Virtual Machines.
+    to pool the normal PostgreSQL port, or the stolon-proxy port.
+    This role is part of PgVillage, which is an opinionated PostgreSQL deployment for Virtual Machines.
 
   company: Nibble-IT
 

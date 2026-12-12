@@ -2,8 +2,8 @@ PgBouncer
 =========
 
 PGBouncer is a connection pooler for PostgreSQL.
-This role installs pgbouncer as a systemd service and configures it to pool the normal PostgreSQL port, or the solon-proxy port.
-This role is part of PgVillage, which is an opinated PostgreSQL deployment for Virtual Machines.
+This role installs pgbouncer as a systemd service and configures it to pool the normal PostgreSQL port, or the stolon-proxy port.
+This role is part of PgVillage, which is an opinionated PostgreSQL deployment for Virtual Machines.
 
 Requirements
 ------------
